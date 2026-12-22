@@ -1,0 +1,13 @@
+check_id,check,expected evidence
+C01,Asset and owner recorded,VM inventory
+C02,Scope and host-only adapter checked,VM network settings
+C03,Operating system and patch source recorded,Owner inventory
+C04,Unneeded services identified,Approved service list
+C05,SMB protocol and access policy reviewed,Configuration only
+C06,FTP use and encryption reviewed,Configuration only
+C07,DNS transfer policy reviewed,Owner-approved ACL evidence
+C08,TLS and response headers reviewed,Local portal response
+C09,Application roles and synthetic record ownership reviewed,Two disposable accounts
+C10,Logging and time synchronization reviewed,Configuration evidence
+C11,Scanner findings manually validated,Raw result plus owner evidence
+C12,Limitations and false positives documented,Final report

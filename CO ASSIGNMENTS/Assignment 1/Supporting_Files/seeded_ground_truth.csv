@@ -1,0 +1,10 @@
+id,condition,truth
+V1,Apache HTTP Server 2.4.49 seeded on portal emulator,true
+V2,SMBv1 enabled on Windows evaluation VM,true
+V3,Anonymous or cleartext FTP condition on Linux emulator,true
+V4,Lab DNS transfer ACL intentionally too broad,true
+V5,Portal missing Content-Security-Policy header,true
+V6,Cross-user appointment record access-control flaw,true
+V7,Verbose lab debug route,true
+V8,Legacy SSH configuration fixture,true
+N1-N12,Twelve clean control checks,false

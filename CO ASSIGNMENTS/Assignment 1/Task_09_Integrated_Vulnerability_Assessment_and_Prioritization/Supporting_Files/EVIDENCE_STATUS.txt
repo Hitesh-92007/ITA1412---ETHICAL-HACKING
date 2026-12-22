@@ -1,0 +1,1 @@
+Synthetic, offline training fixture. No real scanner output is included. Replace with actual authorized lab evidence before submission.

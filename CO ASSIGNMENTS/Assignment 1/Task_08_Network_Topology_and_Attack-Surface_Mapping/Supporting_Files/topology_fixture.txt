@@ -1,0 +1,5 @@
+SYNTHETIC MAP - not a capture
+Traceroute: Kali .10 -> flat host-only segment -> portal .40
+Nmap:      Kali .10 -> Linux .20, Windows .30, Portal .40, DNS/File .50
+Passive:   Kali .10 <- local broadcasts <- Windows .30, Portal .40, DNS/File .50
+Truth:     host .1, Kali .10, Linux .20, Windows .30, Portal .40, DNS/File .50

@@ -1,0 +1,1 @@
+{"synthetic":true,"domain":"sentrycare.example","entities":[{"type":"domain","value":"sentrycare.example"},{"type":"host","value":"portal.sentrycare.example"},{"type":"ip","value":"192.0.2.40","note":"documentation address only"},{"type":"mailbox","value":"sample.staff@sentrycare.example","note":"fictional"},{"type":"document","value":"mock-public-policy.pdf"}],"observed":false}

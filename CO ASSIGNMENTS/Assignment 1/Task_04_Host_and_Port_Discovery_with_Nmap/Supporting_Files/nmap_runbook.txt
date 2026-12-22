@@ -1,0 +1,6 @@
+NOT EXECUTED - host-only lab scope only
+nmap -sT -T2 -p 21,22,53,80,443,445,3389 192.168.56.0/24 -oN task4-connect-T2.txt
+nmap -sT -T3 -p 21,22,53,80,443,445,3389 192.168.56.0/24 -oN task4-connect-T3.txt
+nmap -sT -T4 -p 21,22,53,80,443,445,3389 192.168.56.0/24 -oN task4-connect-T4.txt
+sudo nmap -sS -T3 -p 21,22,53,80,443,445,3389 192.168.56.0/24 -oN task4-syn.txt
+sudo nmap -sU -T3 -p 53,67,123,161 192.168.56.0/24 -oN task4-udp.txt

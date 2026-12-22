@@ -1,0 +1,4 @@
+service,seeded_condition,cve,cvss31,verification_needed
+vsftpd,2.3.4 affected download builds,CVE-2011-2523,9.8,verify exact package provenance
+Apache HTTP Server,2.4.49,CVE-2021-41773,9.8,verify Alias/access configuration
+Windows SMBv1,affected release and missing patch,CVE-2017-0144,8.8,verify OS and patch state

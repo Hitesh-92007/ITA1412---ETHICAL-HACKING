@@ -1,0 +1,4 @@
+site:sentrycare.example
+site:sentrycare.example filetype:pdf
+site:sentrycare.example intitle:login
+site:sentrycare.example filetype:xlsx
