@@ -11,8 +11,8 @@ from http.client import HTTPConnection
 from pathlib import Path
 import json
 
-OUT = Path(r"C:\Users\Hitesh\Documents\Codex\2026-10-15\i-x20\ita1412_assignment1\repo_payload\CO ASSIGNMENTS\Assignment 1\Supporting_Files\LOCAL_LOOPBACK_DEMO")
-DOWNLOADS = Path(r"C:\Users\Hitesh\Downloads")
+OUT = Path(__file__).resolve().parents[2] / "Supporting_Files" / "LOCAL_LOOPBACK_DEMO"
+DOWNLOADS = Path.home() / "Downloads"
 
 class LabHTTP(BaseHTTPRequestHandler):
     server_version = "SyntheticLab/1.0"
@@ -108,3 +108,4 @@ def main():
 
 if __name__ == "__main__":
     main()
+
