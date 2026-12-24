@@ -1,0 +1,16 @@
+{
+  "evidence_type": "ACTUAL LOCAL LOOPBACK PYTHON DEMO",
+  "binding": "127.0.0.1 only; no other host was contacted",
+  "tools": "Python standard library only; not Nmap, Nikto, ZAP, Nessus, GVM or Nuclei",
+  "ports": {
+    "http": 55325,
+    "ftp_banner": 55326,
+    "ssh_banner": 55327
+  },
+  "ftp_banner": "220 SyntheticLab FTP banner; fixture version vsftpd 2.3.4",
+  "ssh_banner": "SSH-2.0-SyntheticLab_OpenSSH_7.2p2",
+  "http_status": 200,
+  "http_server_header": "SyntheticLab/1.0",
+  "content_security_policy": "missing",
+  "body_contains_synthetic_marker": true
+}

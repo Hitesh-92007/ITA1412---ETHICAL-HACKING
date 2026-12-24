@@ -1,0 +1,11 @@
+ACTUAL LOCAL LOOPBACK PYTHON DEMO
+Scope: 127.0.0.1 only. Three temporary services were started and closed by this script.
+No VM subnet, public address, hospital or third-party host was contacted.
+Tools: Python standard library only; this is not an Nmap/Nikto/ZAP/Nessus/GVM/Nuclei capture.
+FTP-like banner on 127.0.0.1:55326: 220 SyntheticLab FTP banner; fixture version vsftpd 2.3.4
+SSH-like banner on 127.0.0.1:55327: SSH-2.0-SyntheticLab_OpenSSH_7.2p2
+HTTP GET 127.0.0.1:55325/: status 200
+HTTP Server header: SyntheticLab/1.0
+Content-Security-Policy: missing
+Synthetic body marker present: yes
+Conclusion: local banner/header collection worked. Actual assignment scanner outputs still require an authorized VM lab.

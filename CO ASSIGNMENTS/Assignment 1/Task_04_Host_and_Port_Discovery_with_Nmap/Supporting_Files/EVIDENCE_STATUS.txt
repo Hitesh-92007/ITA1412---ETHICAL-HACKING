@@ -1,1 +1,2 @@
-Synthetic, offline training fixture. No real scanner output is included. Replace with actual authorized lab evidence before submission.
+Nmap scanner capture: NOT AVAILABLE in this environment.
+Supplementary local exercise: a Python-standard-library demo bound only to 127.0.0.1 is included at ../../Supporting_Files/LOCAL_LOOPBACK_DEMO. It is not an Nmap run and must not be presented as Nmap evidence. No third-party system was contacted.
